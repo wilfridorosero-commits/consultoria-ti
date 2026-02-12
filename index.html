@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Consultoría Informática | Wilfrido</title>
+  <style>
+    :root { --bg:#0b1220; --card:#101a33; --txt:#eaf0ff; --mut:#b9c5ff; --acc:#6aa7ff; }
+    body{ margin:0; font-family:system-ui,Segoe UI,Roboto,Arial; background:linear-gradient(180deg,var(--bg),#070b14); color:var(--txt); }
+    .wrap{ max-width:1000px; margin:0 auto; padding:28px 18px 60px; }
+    header{ display:flex; justify-content:space-between; align-items:center; gap:12px; }
+    .brand{ font-weight:800; letter-spacing:.2px; }
+    nav a{ color:var(--mut); text-decoration:none; margin-left:14px; font-size:14px; }
+    nav a:hover{ color:var(--txt); }
+    .hero{ padding:56px 0 22px; display:grid; grid-template-columns: 1.3fr .7fr; gap:22px; align-items:center; }
+    .hero h1{ font-size:42px; line-height:1.05; margin:0 0 12px; }
+    .hero p{ color:var(--mut); font-size:16px; margin:0 0 18px; }
+    .btns{ display:flex; gap:10px; flex-wrap:wrap; }
+    .btn{ background:var(--acc); color:#061022; border:none; padding:12px 14px; border-radius:12px; font-weight:700; cursor:pointer; text-decoration:none; }
+    .btn.secondary{ background:transparent; color:var(--txt); border:1px solid #2a3d74; }
+    .card{ background:rgba(16,26,51,.85); border:1px solid rgba(120,150,255,.18); border-radius:18px; padding:16px; }
+    .grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+    h2{ margin:26px 0 10px; font-size:22px; }
+    .mut{ color:var(--mut); }
+    .service h3{ margin:0 0 6px; font-size:16px; }
+    .service p{ margin:0; color:var(--mut); font-size:14px; line-height:1.35; }
+    .steps{ display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+    .step{ font-size:13px; }
+    footer{ margin-top:28px; color:var(--mut); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+    @media (max-width:900px){
+      .hero{ grid-template-columns:1fr; }
+      .grid{ grid-template-columns:1fr; }
+      .steps{ grid-template-columns:1fr; }
+      .hero h1{ font-size:34px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Consultoría TI</div>
+      <nav>
+        <a href="#servicios">Servicios</a>
+        <a href="#metodo">Método</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Seguridad y consultoría informática<br/>para decisiones con respaldo</h1>
+        <p>Diagnóstico, controles y mejoras prácticas para reducir riesgos, cumplir normativa y elevar la confiabilidad de tus sistemas.</p>
+        <div class="btns">
+          <a class="btn" href="#contacto">Agenda una llamada</a>
+          <a class="btn secondary" href="mailto:tucorreo@dominio.com">Escríbeme por correo</a>
+        </div>
+        <p class="mut" style="margin-top:10px;">Quito • Atención remota a todo Ecuador</p>
+      </div>
+      <div class="card">
+        <strong>Lo que recibes</strong>
+        <ul class="mut">
+          <li>Informe ejecutivo + técnico</li>
+          <li>Matriz de riesgos y controles</li>
+          <li>Plan de acción priorizado</li>
+          <li>Acompañamiento opcional</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <div class="grid">
+        <div class="card service">
+          <h3>Diagnóstico y auditoría TI</h3>
+          <p>Revisión de infraestructura, accesos, respaldos, redes y operación. Evidencia y recomendaciones accionables.</p>
+        </div>
+        <div class="card service">
+          <h3>Seguridad de la información</h3>
+          <p>Políticas, control de accesos, hardening, gestión de vulnerabilidades y capacitación al personal.</p>
+        </div>
+        <div class="card service">
+          <h3>Cumplimiento y Gobierno TI</h3>
+          <p>Alineación a buenas prácticas (ISO 27001/27002, COBIT) y soporte de evidencias para auditorías.</p>
+        </div>
+        <div class="card service">
+          <h3>Continuidad y respaldos</h3>
+          <p>Estrategia de backups, pruebas de restauración, RPO/RTO, procedimientos y simulacros.</p>
+        </div>
+        <div class="card service">
+          <h3>Bases de datos y trazabilidad</h3>
+          <p>Permisos, bitácoras, integridad, control de cambios y mejoras de rendimiento cuando aplique.</p>
+        </div>
+        <div class="card service">
+          <h3>Soporte por horas</h3>
+          <p>Acompañamiento mensual para resolver incidentes, priorizar mejoras y dar seguimiento.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="metodo">
+      <h2>Método de trabajo</h2>
+      <div class="steps">
+        <div class="card step"><strong>1) Levantamiento</strong><br/><span class="mut">Reunión + checklist</span></div>
+        <div class="card step"><strong>2) Diagnóstico</strong><br/><span class="mut">Pruebas y evidencia</span></div>
+        <div class="card step"><strong>3) Informe</strong><br/><span class="mut">Hallazgos y conclusiones</span></div>
+        <div class="card step"><strong>4) Plan</strong><br/><span class="mut">Prioridades y responsables</span></div>
+        <div class="card step"><strong>5) Seguimiento</strong><br/><span class="mut">Acompañamiento</span></div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <div class="card">
+        <p class="mut" style="margin-top:0;">Cuéntame qué necesitas y te respondo con una propuesta clara (alcance, tiempos y costo).</p>
+        <p><strong>Email:</strong> <a style="color:var(--acc)" href="mailto:tucorreo@dominio.com">tucorreo@dominio.com</a></p>
+        <p><strong>WhatsApp:</strong> <a style="color:var(--acc)" href="https://wa.me/593XXXXXXXXX">+593 XXXXXXXXX</a></p>
+        <p class="mut">Horario sugerido: Lun–Vie 08h00–18h00</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Consultoría TI</div>
+      <div class="mut">Confidencialidad • Buenas prácticas • Resultados</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
